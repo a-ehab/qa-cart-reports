@@ -1,0 +1,11 @@
+{
+  "runId": "local-202612150002",
+  "startedAt": "2026-12-15T00:01:54.595Z",
+  "passed": 2,
+  "failed": 1,
+  "total": 3,
+  "trigger": "test-executor (local PC)",
+  "seed": 7,
+  "runType": "local",
+  "spec": "functional-auth"
+}
