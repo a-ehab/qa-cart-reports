@@ -1,0 +1,396 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ShipTest run 49426399878</title><style>
+  :root { color-scheme: light dark; --ok:#1a7f37; --bad:#cf222e; --warn:#9a6700; --muted:#6e7781; --card:rgba(127,127,127,.08); }
+  body { font-family: system-ui, -apple-system, Segoe UI, sans-serif; max-width: 1100px; margin: 32px auto; padding: 0 16px; line-height: 1.45; }
+  a { color: #0969da; } h1 { margin-bottom: 4px; } .muted { color: var(--muted); }
+  .badge { display:inline-block; padding:2px 10px; border-radius:999px; font-weight:600; font-size:.85em; color:#fff; }
+  .passed,.flaky { background:var(--ok); } .failed,.timedOut,.interrupted { background:var(--bad); } .skipped { background:var(--muted); }
+  .card { background:var(--card); border-radius:12px; padding:16px 20px; margin:20px 0; }
+  .media { display:grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap:12px; margin-top:12px; }
+  video, img { width:100%; border-radius:8px; border:1px solid rgba(127,127,127,.3); background:#000; }
+  img { background:transparent; } figure { margin:0; } figcaption { font-size:.85em; color:var(--muted); }
+  pre { white-space:pre-wrap; background:rgba(207,34,46,.08); padding:10px; border-radius:8px; }
+  table { border-collapse: collapse; width:100%; } td, th { text-align:left; padding:8px; border-bottom:1px solid rgba(127,127,127,.25); }</style></head><body>
+<p><a href="../../">← All runs</a></p>
+<h1>ShipTest UI test run</h1>
+<p class="muted">15 Dec 2026, 02:10 (Cairo) • test-executor functional-auth run • 31/37 passed • <b style="color:var(--bad)">6 failed</b></p>
+<p><a href="report/index.html">📊 Open the full Playwright HTML report</a> &nbsp;•&nbsp; seed <code>753900</code> • github run</p>
+<table><tr><th>Test case</th><th>Device</th><th>Result</th><th>Evidence</th></tr><tr><td>REG-001 Register with valid data (Gulf country – Saudi Arabia)</td><td>Android – Pixel 7 (Chrome)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-001-pixel-7">video &amp; screenshots</a></td></tr><tr><td>REG-002 Register with a non-Gulf country (Jordan)</td><td>Android – Galaxy S24 (Samsung Internet)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-002-galaxy-s24">video &amp; screenshots</a></td></tr><tr><td>REG-003 Profile becomes the default sender</td><td>Android – Galaxy S24 (Samsung Internet)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-003-galaxy-s24">video &amp; screenshots</a></td></tr><tr><td>REG-004 Mandatory fields – each empty field blocks Sign Up</td><td>Android – Pixel 7 (Chrome)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-004-pixel-7">video &amp; screenshots</a></td></tr><tr><td>REG-005 Invalid email formats are rejected</td><td>Android – Galaxy S24 (Samsung Internet)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-005-galaxy-s24">video &amp; screenshots</a></td></tr><tr><td>REG-006 Duplicate email (exact match) is rejected</td><td>iOS – iPhone 14 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-006-iphone-14">video &amp; screenshots</a></td></tr><tr><td>REG-007 Duplicate email in another letter case is rejected</td><td>Desktop Firefox</td><td><span class="badge passed">passed</span></td><td><a href="#reg-007-desktop-firefox">video &amp; screenshots</a></td></tr><tr><td>REG-008 Password length boundary 5 / 6 characters</td><td>Android – Pixel 7 (Chrome)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-008-pixel-7">video &amp; screenshots</a></td></tr><tr><td>REG-009 Confirm Password mismatch</td><td>iOS – iPhone 14 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-009-iphone-14">video &amp; screenshots</a></td></tr><tr><td>REG-010 Full name boundary 1 / 2 characters and whitespace only</td><td>Android – Pixel 7 (Chrome)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-010-pixel-7">video &amp; screenshots</a></td></tr><tr><td>REG-011 Full name accepts letters only (US-116)</td><td>Desktop Chrome</td><td><span class="badge failed">failed</span></td><td><a href="#reg-011-desktop-chrome">video &amp; screenshots</a></td></tr><tr><td>REG-012 Phone number length boundary 9 / 10 / 15 / 16</td><td>Desktop Firefox</td><td><span class="badge passed">passed</span></td><td><a href="#reg-012-desktop-firefox">video &amp; screenshots</a></td></tr><tr><td>REG-013 Phone minimum counts digits, not separators (US-001)</td><td>Desktop Chrome</td><td><span class="badge failed">failed</span></td><td><a href="#reg-013-desktop-chrome">video &amp; screenshots</a></td></tr><tr><td>REG-014 City length boundary 1 / 2</td><td>iOS – iPhone 14 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-014-iphone-14">video &amp; screenshots</a></td></tr><tr><td>REG-015 Street length boundary 4 / 5 for a Gulf country</td><td>iOS – iPad gen 7 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-015-ipad">video &amp; screenshots</a></td></tr><tr><td>REG-016 Street is optional for a non-Gulf country (US-001)</td><td>iOS – iPad gen 7 (Safari)</td><td><span class="badge failed">failed</span></td><td><a href="#reg-016-ipad">video &amp; screenshots</a></td></tr><tr><td>REG-017 Postal code length boundary 2 / 3 / 10 / 11</td><td>Desktop Firefox</td><td><span class="badge passed">passed</span></td><td><a href="#reg-017-desktop-firefox">video &amp; screenshots</a></td></tr><tr><td>REG-018 Several invalid fields at once – first error only</td><td>iOS – iPad gen 7 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-018-ipad">video &amp; screenshots</a></td></tr><tr><td>REG-019 Sign Up button loading state and page links</td><td>Desktop Firefox</td><td><span class="badge passed">passed</span></td><td><a href="#reg-019-desktop-firefox">video &amp; screenshots</a></td></tr><tr><td>REG-020 Logged-in user opening /register is redirected</td><td>iOS – iPhone 14 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-020-iphone-14">video &amp; screenshots</a></td></tr><tr><td>REG-021 Country dropdown shows exactly the 10 supported countries</td><td>Android – Galaxy S24 (Samsung Internet)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-021-galaxy-s24">video &amp; screenshots</a></td></tr><tr><td>REG-022 Password fields are masked (Sign Up and Log In)</td><td>Desktop Firefox</td><td><span class="badge passed">passed</span></td><td><a href="#reg-022-desktop-firefox">video &amp; screenshots</a></td></tr><tr><td>REG-023 Leading/trailing spaces in email on Sign Up</td><td>iOS – iPad gen 7 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#reg-023-ipad">video &amp; screenshots</a></td></tr><tr><td>LOG-001 Log in with valid credentials</td><td>iOS – iPhone 14 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#log-001-iphone-14">video &amp; screenshots</a></td></tr><tr><td>LOG-002 Login email is case-insensitive</td><td>Android – Pixel 7 (Chrome)</td><td><span class="badge passed">passed</span></td><td><a href="#log-002-pixel-7">video &amp; screenshots</a></td></tr><tr><td>LOG-003 Log in with a wrong password</td><td>Desktop Chrome</td><td><span class="badge passed">passed</span></td><td><a href="#log-003-desktop-chrome">video &amp; screenshots</a></td></tr><tr><td>LOG-004 Log in with an unknown email shows the same generic error</td><td>Android – Galaxy S24 (Samsung Internet)</td><td><span class="badge passed">passed</span></td><td><a href="#log-004-galaxy-s24">video &amp; screenshots</a></td></tr><tr><td>LOG-005 Empty email and/or password blocks login</td><td>Android – Galaxy S24 (Samsung Internet)</td><td><span class="badge passed">passed</span></td><td><a href="#log-005-galaxy-s24">video &amp; screenshots</a></td></tr><tr><td>LOG-006 Newly registered user can log out and log back in</td><td>iOS – iPhone 14 (Safari)</td><td><span class="badge failed">failed</span></td><td><a href="#log-006-iphone-14">video &amp; screenshots</a></td></tr><tr><td>LOG-007 Log In button loading state and &quot;Sign up here&quot; link</td><td>Desktop Chrome</td><td><span class="badge passed">passed</span></td><td><a href="#log-007-desktop-chrome">video &amp; screenshots</a></td></tr><tr><td>LOG-008 Session persists after reload and in a new tab</td><td>Android – Pixel 7 (Chrome)</td><td><span class="badge passed">passed</span></td><td><a href="#log-008-pixel-7">video &amp; screenshots</a></td></tr><tr><td>LOG-009 Log out ends the session</td><td>Desktop Chrome</td><td><span class="badge passed">passed</span></td><td><a href="#log-009-desktop-chrome">video &amp; screenshots</a></td></tr><tr><td>LOG-010 Protected pages redirect to Log In when logged out</td><td>Desktop Chrome</td><td><span class="badge passed">passed</span></td><td><a href="#log-010-desktop-chrome">video &amp; screenshots</a></td></tr><tr><td>LOG-011 Logged-in user opening /login is redirected</td><td>Desktop Firefox</td><td><span class="badge passed">passed</span></td><td><a href="#log-011-desktop-firefox">video &amp; screenshots</a></td></tr><tr><td>LOG-012 Return to the originally requested page after login (US-005)</td><td>Desktop Chrome</td><td><span class="badge failed">failed</span></td><td><a href="#log-012-desktop-chrome">video &amp; screenshots</a></td></tr><tr><td>LOG-013 Switching users shows only the new user&#39;s data</td><td>iOS – iPad gen 7 (Safari)</td><td><span class="badge failed">failed</span></td><td><a href="#log-013-ipad">video &amp; screenshots</a></td></tr><tr><td>LOG-014 Leading/trailing spaces in email on Log In</td><td>iOS – iPad gen 7 (Safari)</td><td><span class="badge passed">passed</span></td><td><a href="#log-014-ipad">video &amp; screenshots</a></td></tr></table>
+
+  <section class="card" id="reg-001-pixel-7">
+    <h2 style="margin:0 0 6px">REG-001 Register with valid data (Gulf country – Saudi Arabia)</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Pixel 7 (Chrome)</code> &nbsp;•&nbsp; 5.5s</div>
+    <ul><li><b>Jira:</b> KAN-182</li><li><b>Browser:</b> Chromium (Chrome for Android) · 412×839 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-001_pixel-7_01_form-filled.png" target="_blank"><img loading="lazy" src="media/REG-001_pixel-7_01_form-filled.png" alt="REG-001_pixel-7_01_form-filled"></a><figcaption>REG-001_pixel-7_01_form-filled (click to enlarge)</figcaption></figure><figure><a href="media/REG-001_pixel-7_02_logged-in-after-sign-up.png" target="_blank"><img loading="lazy" src="media/REG-001_pixel-7_02_logged-in-after-sign-up.png" alt="REG-001_pixel-7_02_logged-in-after-sign-up"></a><figcaption>REG-001_pixel-7_02_logged-in-after-sign-up (click to enlarge)</figcaption></figure><figure><a href="media/REG-001_pixel-7_03_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-001_pixel-7_03_final-screen.png" alt="REG-001_pixel-7_03_final-screen"></a><figcaption>REG-001_pixel-7_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-001_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-002-galaxy-s24">
+    <h2 style="margin:0 0 6px">REG-002 Register with a non-Gulf country (Jordan)</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Galaxy S24 (Samsung Internet)</code> &nbsp;•&nbsp; 4.6s</div>
+    <ul><li><b>Jira:</b> KAN-183</li><li><b>Browser:</b> Chromium (Samsung Internet identity) · 360×780 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-002_galaxy-s24_01_sender-card-jordan.png" target="_blank"><img loading="lazy" src="media/REG-002_galaxy-s24_01_sender-card-jordan.png" alt="REG-002_galaxy-s24_01_sender-card-jordan"></a><figcaption>REG-002_galaxy-s24_01_sender-card-jordan (click to enlarge)</figcaption></figure><figure><a href="media/REG-002_galaxy-s24_02_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-002_galaxy-s24_02_final-screen.png" alt="REG-002_galaxy-s24_02_final-screen"></a><figcaption>REG-002_galaxy-s24_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-002_galaxy-s24_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-003-galaxy-s24">
+    <h2 style="margin:0 0 6px">REG-003 Profile becomes the default sender</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Galaxy S24 (Samsung Internet)</code> &nbsp;•&nbsp; 4.3s</div>
+    <ul><li><b>Jira:</b> KAN-184</li><li><b>Browser:</b> Chromium (Samsung Internet identity) · 360×780 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-003_galaxy-s24_01_sender-card-read-only-receiver-unlocked.png" target="_blank"><img loading="lazy" src="media/REG-003_galaxy-s24_01_sender-card-read-only-receiver-unlocked.png" alt="REG-003_galaxy-s24_01_sender-card-read-only-receiver-unlocked"></a><figcaption>REG-003_galaxy-s24_01_sender-card-read-only-receiver-unlocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-003_galaxy-s24_02_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-003_galaxy-s24_02_final-screen.png" alt="REG-003_galaxy-s24_02_final-screen"></a><figcaption>REG-003_galaxy-s24_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-003_galaxy-s24_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-004-pixel-7">
+    <h2 style="margin:0 0 6px">REG-004 Mandatory fields – each empty field blocks Sign Up</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Pixel 7 (Chrome)</code> &nbsp;•&nbsp; 25.5s</div>
+    <ul><li><b>Jira:</b> KAN-185</li><li><b>Browser:</b> Chromium (Chrome for Android) · 412×839 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-004_pixel-7_01_empty-email-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_01_empty-email-blocked.png" alt="REG-004_pixel-7_01_empty-email-blocked"></a><figcaption>REG-004_pixel-7_01_empty-email-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_02_empty-password-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_02_empty-password-blocked.png" alt="REG-004_pixel-7_02_empty-password-blocked"></a><figcaption>REG-004_pixel-7_02_empty-password-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_03_empty-confirm-password-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_03_empty-confirm-password-blocked.png" alt="REG-004_pixel-7_03_empty-confirm-password-blocked"></a><figcaption>REG-004_pixel-7_03_empty-confirm-password-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_04_empty-full-name-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_04_empty-full-name-blocked.png" alt="REG-004_pixel-7_04_empty-full-name-blocked"></a><figcaption>REG-004_pixel-7_04_empty-full-name-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_05_empty-phone-number-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_05_empty-phone-number-blocked.png" alt="REG-004_pixel-7_05_empty-phone-number-blocked"></a><figcaption>REG-004_pixel-7_05_empty-phone-number-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_06_empty-country-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_06_empty-country-blocked.png" alt="REG-004_pixel-7_06_empty-country-blocked"></a><figcaption>REG-004_pixel-7_06_empty-country-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_07_empty-city-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_07_empty-city-blocked.png" alt="REG-004_pixel-7_07_empty-city-blocked"></a><figcaption>REG-004_pixel-7_07_empty-city-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_08_empty-postal-code-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_08_empty-postal-code-blocked.png" alt="REG-004_pixel-7_08_empty-postal-code-blocked"></a><figcaption>REG-004_pixel-7_08_empty-postal-code-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_09_empty-street-blocked.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_09_empty-street-blocked.png" alt="REG-004_pixel-7_09_empty-street-blocked"></a><figcaption>REG-004_pixel-7_09_empty-street-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-004_pixel-7_10_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-004_pixel-7_10_final-screen.png" alt="REG-004_pixel-7_10_final-screen"></a><figcaption>REG-004_pixel-7_10_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-004_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-005-galaxy-s24">
+    <h2 style="margin:0 0 6px">REG-005 Invalid email formats are rejected</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Galaxy S24 (Samsung Internet)</code> &nbsp;•&nbsp; 11.8s</div>
+    <ul><li><b>Jira:</b> KAN-186</li><li><b>Browser:</b> Chromium (Samsung Internet identity) · 360×780 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-005_galaxy-s24_01_email-abc-blocked.png" target="_blank"><img loading="lazy" src="media/REG-005_galaxy-s24_01_email-abc-blocked.png" alt="REG-005_galaxy-s24_01_email-abc-blocked"></a><figcaption>REG-005_galaxy-s24_01_email-abc-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-005_galaxy-s24_02_email-abc-blocked.png" target="_blank"><img loading="lazy" src="media/REG-005_galaxy-s24_02_email-abc-blocked.png" alt="REG-005_galaxy-s24_02_email-abc-blocked"></a><figcaption>REG-005_galaxy-s24_02_email-abc-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-005_galaxy-s24_03_email-abc-x-alert-invalid-email-format.png" target="_blank"><img loading="lazy" src="media/REG-005_galaxy-s24_03_email-abc-x-alert-invalid-email-format.png" alt="REG-005_galaxy-s24_03_email-abc-x-alert-invalid-email-format"></a><figcaption>REG-005_galaxy-s24_03_email-abc-x-alert-invalid-email-format (click to enlarge)</figcaption></figure><figure><a href="media/REG-005_galaxy-s24_04_email-a-b-x-com-blocked.png" target="_blank"><img loading="lazy" src="media/REG-005_galaxy-s24_04_email-a-b-x-com-blocked.png" alt="REG-005_galaxy-s24_04_email-a-b-x-com-blocked"></a><figcaption>REG-005_galaxy-s24_04_email-a-b-x-com-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-005_galaxy-s24_05_control-email-created.png" target="_blank"><img loading="lazy" src="media/REG-005_galaxy-s24_05_control-email-created.png" alt="REG-005_galaxy-s24_05_control-email-created"></a><figcaption>REG-005_galaxy-s24_05_control-email-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-005_galaxy-s24_06_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-005_galaxy-s24_06_final-screen.png" alt="REG-005_galaxy-s24_06_final-screen"></a><figcaption>REG-005_galaxy-s24_06_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-005_galaxy-s24_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-006-iphone-14">
+    <h2 style="margin:0 0 6px">REG-006 Duplicate email (exact match) is rejected</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPhone 14 (Safari)</code> &nbsp;•&nbsp; 12.7s</div>
+    <ul><li><b>Jira:</b> KAN-187</li><li><b>Browser:</b> WebKit (Safari) · 390×664 · mobile</li><li><b>Known bug:</b> KAN-35 (wording)</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-006_iphone-14_01_duplicate-ksa-qacart-com-alert-email-is-already-registered.png" target="_blank"><img loading="lazy" src="media/REG-006_iphone-14_01_duplicate-ksa-qacart-com-alert-email-is-already-registered.png" alt="REG-006_iphone-14_01_duplicate-ksa-qacart-com-alert-email-is-already-registered"></a><figcaption>REG-006_iphone-14_01_duplicate-ksa-qacart-com-alert-email-is-already-registered (click to enlarge)</figcaption></figure><figure><a href="media/REG-006_iphone-14_02_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-006_iphone-14_02_final-screen.png" alt="REG-006_iphone-14_02_final-screen"></a><figcaption>REG-006_iphone-14_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-006_iphone-14_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-007-desktop-firefox">
+    <h2 style="margin:0 0 6px">REG-007 Duplicate email in another letter case is rejected</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Firefox</code> &nbsp;•&nbsp; 5.0s</div>
+    <ul><li><b>Jira:</b> KAN-188</li><li><b>Browser:</b> Gecko (Firefox) · 1280×720</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-007_desktop-firefox_01_ksa-qacart-com-alert-email-is-already-registered.png" target="_blank"><img loading="lazy" src="media/REG-007_desktop-firefox_01_ksa-qacart-com-alert-email-is-already-registered.png" alt="REG-007_desktop-firefox_01_ksa-qacart-com-alert-email-is-already-registered"></a><figcaption>REG-007_desktop-firefox_01_ksa-qacart-com-alert-email-is-already-registered (click to enlarge)</figcaption></figure><figure><a href="media/REG-007_desktop-firefox_02_ksa-qacart-com-alert-email-is-already-registered.png" target="_blank"><img loading="lazy" src="media/REG-007_desktop-firefox_02_ksa-qacart-com-alert-email-is-already-registered.png" alt="REG-007_desktop-firefox_02_ksa-qacart-com-alert-email-is-already-registered"></a><figcaption>REG-007_desktop-firefox_02_ksa-qacart-com-alert-email-is-already-registered (click to enlarge)</figcaption></figure><figure><a href="media/REG-007_desktop-firefox_03_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-007_desktop-firefox_03_final-screen.png" alt="REG-007_desktop-firefox_03_final-screen"></a><figcaption>REG-007_desktop-firefox_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-007_desktop-firefox_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-008-pixel-7">
+    <h2 style="margin:0 0 6px">REG-008 Password length boundary 5 / 6 characters</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Pixel 7 (Chrome)</code> &nbsp;•&nbsp; 7.7s</div>
+    <ul><li><b>Jira:</b> KAN-189</li><li><b>Browser:</b> Chromium (Chrome for Android) · 412×839 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-008_pixel-7_01_password-ab123-alert-password-must-be-at-least-6-characters.png" target="_blank"><img loading="lazy" src="media/REG-008_pixel-7_01_password-ab123-alert-password-must-be-at-least-6-characters.png" alt="REG-008_pixel-7_01_password-ab123-alert-password-must-be-at-least-6-characters"></a><figcaption>REG-008_pixel-7_01_password-ab123-alert-password-must-be-at-least-6-characters (click to enlarge)</figcaption></figure><figure><a href="media/REG-008_pixel-7_02_password-ab1234-created.png" target="_blank"><img loading="lazy" src="media/REG-008_pixel-7_02_password-ab1234-created.png" alt="REG-008_pixel-7_02_password-ab1234-created"></a><figcaption>REG-008_pixel-7_02_password-ab1234-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-008_pixel-7_03_password-abcdef-created.png" target="_blank"><img loading="lazy" src="media/REG-008_pixel-7_03_password-abcdef-created.png" alt="REG-008_pixel-7_03_password-abcdef-created"></a><figcaption>REG-008_pixel-7_03_password-abcdef-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-008_pixel-7_04_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-008_pixel-7_04_final-screen.png" alt="REG-008_pixel-7_04_final-screen"></a><figcaption>REG-008_pixel-7_04_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-008_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-009-iphone-14">
+    <h2 style="margin:0 0 6px">REG-009 Confirm Password mismatch</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPhone 14 (Safari)</code> &nbsp;•&nbsp; 18.8s</div>
+    <ul><li><b>Jira:</b> KAN-190</li><li><b>Browser:</b> WebKit (Safari) · 390×664 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-009_iphone-14_01_confirm-test-124-alert-passwords-do-not-match.png" target="_blank"><img loading="lazy" src="media/REG-009_iphone-14_01_confirm-test-124-alert-passwords-do-not-match.png" alt="REG-009_iphone-14_01_confirm-test-124-alert-passwords-do-not-match"></a><figcaption>REG-009_iphone-14_01_confirm-test-124-alert-passwords-do-not-match (click to enlarge)</figcaption></figure><figure><a href="media/REG-009_iphone-14_02_confirm-test-123-alert-passwords-do-not-match.png" target="_blank"><img loading="lazy" src="media/REG-009_iphone-14_02_confirm-test-123-alert-passwords-do-not-match.png" alt="REG-009_iphone-14_02_confirm-test-123-alert-passwords-do-not-match"></a><figcaption>REG-009_iphone-14_02_confirm-test-123-alert-passwords-do-not-match (click to enlarge)</figcaption></figure><figure><a href="media/REG-009_iphone-14_03_matching-passwords-created.png" target="_blank"><img loading="lazy" src="media/REG-009_iphone-14_03_matching-passwords-created.png" alt="REG-009_iphone-14_03_matching-passwords-created"></a><figcaption>REG-009_iphone-14_03_matching-passwords-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-009_iphone-14_04_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-009_iphone-14_04_final-screen.png" alt="REG-009_iphone-14_04_final-screen"></a><figcaption>REG-009_iphone-14_04_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-009_iphone-14_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-010-pixel-7">
+    <h2 style="margin:0 0 6px">REG-010 Full name boundary 1 / 2 characters and whitespace only</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Pixel 7 (Chrome)</code> &nbsp;•&nbsp; 7.2s</div>
+    <ul><li><b>Jira:</b> KAN-191</li><li><b>Browser:</b> Chromium (Chrome for Android) · 412×839 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-010_pixel-7_01_name-1-character-alert-name-must-be-at-least-2-characters.png" target="_blank"><img loading="lazy" src="media/REG-010_pixel-7_01_name-1-character-alert-name-must-be-at-least-2-characters.png" alt="REG-010_pixel-7_01_name-1-character-alert-name-must-be-at-least-2-characters"></a><figcaption>REG-010_pixel-7_01_name-1-character-alert-name-must-be-at-least-2-characters (click to enlarge)</figcaption></figure><figure><a href="media/REG-010_pixel-7_02_name-spaces-only-alert-name-must-be-at-least-2-characters.png" target="_blank"><img loading="lazy" src="media/REG-010_pixel-7_02_name-spaces-only-alert-name-must-be-at-least-2-characters.png" alt="REG-010_pixel-7_02_name-spaces-only-alert-name-must-be-at-least-2-characters"></a><figcaption>REG-010_pixel-7_02_name-spaces-only-alert-name-must-be-at-least-2-characters (click to enlarge)</figcaption></figure><figure><a href="media/REG-010_pixel-7_03_name-al-created.png" target="_blank"><img loading="lazy" src="media/REG-010_pixel-7_03_name-al-created.png" alt="REG-010_pixel-7_03_name-al-created"></a><figcaption>REG-010_pixel-7_03_name-al-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-010_pixel-7_04_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-010_pixel-7_04_final-screen.png" alt="REG-010_pixel-7_04_final-screen"></a><figcaption>REG-010_pixel-7_04_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-010_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-011-desktop-chrome">
+    <h2 style="margin:0 0 6px">REG-011 Full name accepts letters only (US-116)</h2>
+    <div><span class="badge failed">failed</span>
+      &nbsp;Device: <code>Desktop Chrome</code> &nbsp;•&nbsp; 9.8s</div>
+    <ul><li><b>Jira:</b> KAN-192</li><li><b>Browser:</b> Chromium (Chrome) · 1280×720</li><li><b>Known bug:</b> KAN-17</li></ul>
+    <pre>Error: &quot;John123&quot; must be rejected (letters only)
+Error: &quot;User@Name&quot; must be rejected (letters only)
+Error: &quot;A1&quot; must be rejected (letters only)</pre>
+    <div class="media">
+      <figure><a href="media/REG-011_desktop-chrome_01_name-john123-created.png" target="_blank"><img loading="lazy" src="media/REG-011_desktop-chrome_01_name-john123-created.png" alt="REG-011_desktop-chrome_01_name-john123-created"></a><figcaption>REG-011_desktop-chrome_01_name-john123-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-011_desktop-chrome_02_name-user-name-created.png" target="_blank"><img loading="lazy" src="media/REG-011_desktop-chrome_02_name-user-name-created.png" alt="REG-011_desktop-chrome_02_name-user-name-created"></a><figcaption>REG-011_desktop-chrome_02_name-user-name-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-011_desktop-chrome_03_name-a1-created.png" target="_blank"><img loading="lazy" src="media/REG-011_desktop-chrome_03_name-a1-created.png" alt="REG-011_desktop-chrome_03_name-a1-created"></a><figcaption>REG-011_desktop-chrome_03_name-a1-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-011_desktop-chrome_04_name-mary-jane-created.png" target="_blank"><img loading="lazy" src="media/REG-011_desktop-chrome_04_name-mary-jane-created.png" alt="REG-011_desktop-chrome_04_name-mary-jane-created"></a><figcaption>REG-011_desktop-chrome_04_name-mary-jane-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-011_desktop-chrome_05_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-011_desktop-chrome_05_final-screen.png" alt="REG-011_desktop-chrome_05_final-screen"></a><figcaption>REG-011_desktop-chrome_05_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-011_desktop-chrome_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-012-desktop-firefox">
+    <h2 style="margin:0 0 6px">REG-012 Phone number length boundary 9 / 10 / 15 / 16</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Firefox</code> &nbsp;•&nbsp; 11.8s</div>
+    <ul><li><b>Jira:</b> KAN-193</li><li><b>Browser:</b> Gecko (Firefox) · 1280×720</li><li><b>Known bug:</b> KAN-35 (wording)</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-012_desktop-firefox_01_phone-9-digits-alert-phone-number-must-be-between-10-15-digi.png" target="_blank"><img loading="lazy" src="media/REG-012_desktop-firefox_01_phone-9-digits-alert-phone-number-must-be-between-10-15-digi.png" alt="REG-012_desktop-firefox_01_phone-9-digits-alert-phone-number-must-be-between-10-15-digi"></a><figcaption>REG-012_desktop-firefox_01_phone-9-digits-alert-phone-number-must-be-between-10-15-digi (click to enlarge)</figcaption></figure><figure><a href="media/REG-012_desktop-firefox_02_phone-10-digits-created.png" target="_blank"><img loading="lazy" src="media/REG-012_desktop-firefox_02_phone-10-digits-created.png" alt="REG-012_desktop-firefox_02_phone-10-digits-created"></a><figcaption>REG-012_desktop-firefox_02_phone-10-digits-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-012_desktop-firefox_03_phone-15-digits-created.png" target="_blank"><img loading="lazy" src="media/REG-012_desktop-firefox_03_phone-15-digits-created.png" alt="REG-012_desktop-firefox_03_phone-15-digits-created"></a><figcaption>REG-012_desktop-firefox_03_phone-15-digits-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-012_desktop-firefox_04_phone-16-digits-alert-phone-number-must-be-at-most-15-charac.png" target="_blank"><img loading="lazy" src="media/REG-012_desktop-firefox_04_phone-16-digits-alert-phone-number-must-be-at-most-15-charac.png" alt="REG-012_desktop-firefox_04_phone-16-digits-alert-phone-number-must-be-at-most-15-charac"></a><figcaption>REG-012_desktop-firefox_04_phone-16-digits-alert-phone-number-must-be-at-most-15-charac (click to enlarge)</figcaption></figure><figure><a href="media/REG-012_desktop-firefox_05_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-012_desktop-firefox_05_final-screen.png" alt="REG-012_desktop-firefox_05_final-screen"></a><figcaption>REG-012_desktop-firefox_05_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-012_desktop-firefox_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-013-desktop-chrome">
+    <h2 style="margin:0 0 6px">REG-013 Phone minimum counts digits, not separators (US-001)</h2>
+    <div><span class="badge failed">failed</span>
+      &nbsp;Device: <code>Desktop Chrome</code> &nbsp;•&nbsp; 7.9s</div>
+    <ul><li><b>Jira:</b> KAN-194</li><li><b>Browser:</b> Chromium (Chrome) · 1280×720</li><li><b>Known bug:</b> KAN-15</li></ul>
+    <pre>Error: +1-234-567 has fewer than 10 digits and must be rejected
+Error: 050-123-456 has fewer than 10 digits and must be rejected</pre>
+    <div class="media">
+      <figure><a href="media/REG-013_desktop-chrome_01_phone-1-234-567-created.png" target="_blank"><img loading="lazy" src="media/REG-013_desktop-chrome_01_phone-1-234-567-created.png" alt="REG-013_desktop-chrome_01_phone-1-234-567-created"></a><figcaption>REG-013_desktop-chrome_01_phone-1-234-567-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-013_desktop-chrome_02_phone-050-123-456-created.png" target="_blank"><img loading="lazy" src="media/REG-013_desktop-chrome_02_phone-050-123-456-created.png" alt="REG-013_desktop-chrome_02_phone-050-123-456-created"></a><figcaption>REG-013_desktop-chrome_02_phone-050-123-456-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-013_desktop-chrome_03_phone-050-123-4567-created.png" target="_blank"><img loading="lazy" src="media/REG-013_desktop-chrome_03_phone-050-123-4567-created.png" alt="REG-013_desktop-chrome_03_phone-050-123-4567-created"></a><figcaption>REG-013_desktop-chrome_03_phone-050-123-4567-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-013_desktop-chrome_04_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-013_desktop-chrome_04_final-screen.png" alt="REG-013_desktop-chrome_04_final-screen"></a><figcaption>REG-013_desktop-chrome_04_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-013_desktop-chrome_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-014-iphone-14">
+    <h2 style="margin:0 0 6px">REG-014 City length boundary 1 / 2</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPhone 14 (Safari)</code> &nbsp;•&nbsp; 9.3s</div>
+    <ul><li><b>Jira:</b> KAN-195</li><li><b>Browser:</b> WebKit (Safari) · 390×664 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-014_iphone-14_01_city-r-alert-city-is-required.png" target="_blank"><img loading="lazy" src="media/REG-014_iphone-14_01_city-r-alert-city-is-required.png" alt="REG-014_iphone-14_01_city-r-alert-city-is-required"></a><figcaption>REG-014_iphone-14_01_city-r-alert-city-is-required (click to enlarge)</figcaption></figure><figure><a href="media/REG-014_iphone-14_02_city-ri-created.png" target="_blank"><img loading="lazy" src="media/REG-014_iphone-14_02_city-ri-created.png" alt="REG-014_iphone-14_02_city-ri-created"></a><figcaption>REG-014_iphone-14_02_city-ri-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-014_iphone-14_03_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-014_iphone-14_03_final-screen.png" alt="REG-014_iphone-14_03_final-screen"></a><figcaption>REG-014_iphone-14_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-014_iphone-14_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-015-ipad">
+    <h2 style="margin:0 0 6px">REG-015 Street length boundary 4 / 5 for a Gulf country</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPad gen 7 (Safari)</code> &nbsp;•&nbsp; 9.3s</div>
+    <ul><li><b>Jira:</b> KAN-196</li><li><b>Browser:</b> WebKit (Safari) · 810×1080 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-015_ipad_01_street-empty-blocked.png" target="_blank"><img loading="lazy" src="media/REG-015_ipad_01_street-empty-blocked.png" alt="REG-015_ipad_01_street-empty-blocked"></a><figcaption>REG-015_ipad_01_street-empty-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-015_ipad_02_street-road-alert-street-address-is-required.png" target="_blank"><img loading="lazy" src="media/REG-015_ipad_02_street-road-alert-street-address-is-required.png" alt="REG-015_ipad_02_street-road-alert-street-address-is-required"></a><figcaption>REG-015_ipad_02_street-road-alert-street-address-is-required (click to enlarge)</figcaption></figure><figure><a href="media/REG-015_ipad_03_street-road1-created.png" target="_blank"><img loading="lazy" src="media/REG-015_ipad_03_street-road1-created.png" alt="REG-015_ipad_03_street-road1-created"></a><figcaption>REG-015_ipad_03_street-road1-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-015_ipad_04_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-015_ipad_04_final-screen.png" alt="REG-015_ipad_04_final-screen"></a><figcaption>REG-015_ipad_04_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-015_ipad_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-016-ipad">
+    <h2 style="margin:0 0 6px">REG-016 Street is optional for a non-Gulf country (US-001)</h2>
+    <div><span class="badge failed">failed</span>
+      &nbsp;Device: <code>iOS – iPad gen 7 (Safari)</code> &nbsp;•&nbsp; 13.5s</div>
+    <ul><li><b>Jira:</b> KAN-197</li><li><b>Browser:</b> WebKit (Safari) · 810×1080 · mobile</li><li><b>Known bug:</b> KAN-16</li></ul>
+    <pre>Error: Jordan without street should be accepted (: )
+Error: Egypt without street should be accepted (: )
+Error: Iraq without street should be accepted (: )
+Error: Lebanon without street should be accepted (: )</pre>
+    <div class="media">
+      <figure><a href="media/REG-016_ipad_01_jordan-without-street-blocked.png" target="_blank"><img loading="lazy" src="media/REG-016_ipad_01_jordan-without-street-blocked.png" alt="REG-016_ipad_01_jordan-without-street-blocked"></a><figcaption>REG-016_ipad_01_jordan-without-street-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-016_ipad_02_egypt-without-street-blocked.png" target="_blank"><img loading="lazy" src="media/REG-016_ipad_02_egypt-without-street-blocked.png" alt="REG-016_ipad_02_egypt-without-street-blocked"></a><figcaption>REG-016_ipad_02_egypt-without-street-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-016_ipad_03_iraq-without-street-blocked.png" target="_blank"><img loading="lazy" src="media/REG-016_ipad_03_iraq-without-street-blocked.png" alt="REG-016_ipad_03_iraq-without-street-blocked"></a><figcaption>REG-016_ipad_03_iraq-without-street-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-016_ipad_04_lebanon-without-street-blocked.png" target="_blank"><img loading="lazy" src="media/REG-016_ipad_04_lebanon-without-street-blocked.png" alt="REG-016_ipad_04_lebanon-without-street-blocked"></a><figcaption>REG-016_ipad_04_lebanon-without-street-blocked (click to enlarge)</figcaption></figure><figure><a href="media/REG-016_ipad_05_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-016_ipad_05_final-screen.png" alt="REG-016_ipad_05_final-screen"></a><figcaption>REG-016_ipad_05_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-016_ipad_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-017-desktop-firefox">
+    <h2 style="margin:0 0 6px">REG-017 Postal code length boundary 2 / 3 / 10 / 11</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Firefox</code> &nbsp;•&nbsp; 10.5s</div>
+    <ul><li><b>Jira:</b> KAN-198</li><li><b>Browser:</b> Gecko (Firefox) · 1280×720</li><li><b>Known bug:</b> KAN-35 (wording)</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-017_desktop-firefox_01_postal-2-chars-alert-postal-code-must-be-between-3-10-charac.png" target="_blank"><img loading="lazy" src="media/REG-017_desktop-firefox_01_postal-2-chars-alert-postal-code-must-be-between-3-10-charac.png" alt="REG-017_desktop-firefox_01_postal-2-chars-alert-postal-code-must-be-between-3-10-charac"></a><figcaption>REG-017_desktop-firefox_01_postal-2-chars-alert-postal-code-must-be-between-3-10-charac (click to enlarge)</figcaption></figure><figure><a href="media/REG-017_desktop-firefox_02_postal-3-chars-created.png" target="_blank"><img loading="lazy" src="media/REG-017_desktop-firefox_02_postal-3-chars-created.png" alt="REG-017_desktop-firefox_02_postal-3-chars-created"></a><figcaption>REG-017_desktop-firefox_02_postal-3-chars-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-017_desktop-firefox_03_postal-10-chars-created.png" target="_blank"><img loading="lazy" src="media/REG-017_desktop-firefox_03_postal-10-chars-created.png" alt="REG-017_desktop-firefox_03_postal-10-chars-created"></a><figcaption>REG-017_desktop-firefox_03_postal-10-chars-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-017_desktop-firefox_04_postal-11-chars-alert-postal-code-must-be-at-most-10-charact.png" target="_blank"><img loading="lazy" src="media/REG-017_desktop-firefox_04_postal-11-chars-alert-postal-code-must-be-at-most-10-charact.png" alt="REG-017_desktop-firefox_04_postal-11-chars-alert-postal-code-must-be-at-most-10-charact"></a><figcaption>REG-017_desktop-firefox_04_postal-11-chars-alert-postal-code-must-be-at-most-10-charact (click to enlarge)</figcaption></figure><figure><a href="media/REG-017_desktop-firefox_05_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-017_desktop-firefox_05_final-screen.png" alt="REG-017_desktop-firefox_05_final-screen"></a><figcaption>REG-017_desktop-firefox_05_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-017_desktop-firefox_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-018-ipad">
+    <h2 style="margin:0 0 6px">REG-018 Several invalid fields at once – first error only</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPad gen 7 (Safari)</code> &nbsp;•&nbsp; 19.4s</div>
+    <ul><li><b>Jira:</b> KAN-199</li><li><b>Browser:</b> WebKit (Safari) · 810×1080 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-018_ipad_01_password-name-phone-alert-password-must-be-at-least-6-charac.png" target="_blank"><img loading="lazy" src="media/REG-018_ipad_01_password-name-phone-alert-password-must-be-at-least-6-charac.png" alt="REG-018_ipad_01_password-name-phone-alert-password-must-be-at-least-6-charac"></a><figcaption>REG-018_ipad_01_password-name-phone-alert-password-must-be-at-least-6-charac (click to enlarge)</figcaption></figure><figure><a href="media/REG-018_ipad_02_password-name-phone-first-field-fixed-alert-name-must-be-at-.png" target="_blank"><img loading="lazy" src="media/REG-018_ipad_02_password-name-phone-first-field-fixed-alert-name-must-be-at-.png" alt="REG-018_ipad_02_password-name-phone-first-field-fixed-alert-name-must-be-at-"></a><figcaption>REG-018_ipad_02_password-name-phone-first-field-fixed-alert-name-must-be-at- (click to enlarge)</figcaption></figure><figure><a href="media/REG-018_ipad_03_name-phone-city-alert-name-must-be-at-least-2-characters.png" target="_blank"><img loading="lazy" src="media/REG-018_ipad_03_name-phone-city-alert-name-must-be-at-least-2-characters.png" alt="REG-018_ipad_03_name-phone-city-alert-name-must-be-at-least-2-characters"></a><figcaption>REG-018_ipad_03_name-phone-city-alert-name-must-be-at-least-2-characters (click to enlarge)</figcaption></figure><figure><a href="media/REG-018_ipad_04_name-phone-city-first-field-fixed-alert-phone-number-must-be.png" target="_blank"><img loading="lazy" src="media/REG-018_ipad_04_name-phone-city-first-field-fixed-alert-phone-number-must-be.png" alt="REG-018_ipad_04_name-phone-city-first-field-fixed-alert-phone-number-must-be"></a><figcaption>REG-018_ipad_04_name-phone-city-first-field-fixed-alert-phone-number-must-be (click to enlarge)</figcaption></figure><figure><a href="media/REG-018_ipad_05_phone-postal-alert-phone-number-must-be-between-10-15-digits.png" target="_blank"><img loading="lazy" src="media/REG-018_ipad_05_phone-postal-alert-phone-number-must-be-between-10-15-digits.png" alt="REG-018_ipad_05_phone-postal-alert-phone-number-must-be-between-10-15-digits"></a><figcaption>REG-018_ipad_05_phone-postal-alert-phone-number-must-be-between-10-15-digits (click to enlarge)</figcaption></figure><figure><a href="media/REG-018_ipad_06_phone-postal-first-field-fixed-alert-postal-code-must-be-bet.png" target="_blank"><img loading="lazy" src="media/REG-018_ipad_06_phone-postal-first-field-fixed-alert-postal-code-must-be-bet.png" alt="REG-018_ipad_06_phone-postal-first-field-fixed-alert-postal-code-must-be-bet"></a><figcaption>REG-018_ipad_06_phone-postal-first-field-fixed-alert-postal-code-must-be-bet (click to enlarge)</figcaption></figure><figure><a href="media/REG-018_ipad_07_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-018_ipad_07_final-screen.png" alt="REG-018_ipad_07_final-screen"></a><figcaption>REG-018_ipad_07_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-018_ipad_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-019-desktop-firefox">
+    <h2 style="margin:0 0 6px">REG-019 Sign Up button loading state and page links</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Firefox</code> &nbsp;•&nbsp; 6.1s</div>
+    <ul><li><b>Jira:</b> KAN-200</li><li><b>Browser:</b> Gecko (Firefox) · 1280×720</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-019_desktop-firefox_01_sign-up-loading-state.png" target="_blank"><img loading="lazy" src="media/REG-019_desktop-firefox_01_sign-up-loading-state.png" alt="REG-019_desktop-firefox_01_sign-up-loading-state"></a><figcaption>REG-019_desktop-firefox_01_sign-up-loading-state (click to enlarge)</figcaption></figure><figure><a href="media/REG-019_desktop-firefox_02_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-019_desktop-firefox_02_final-screen.png" alt="REG-019_desktop-firefox_02_final-screen"></a><figcaption>REG-019_desktop-firefox_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-019_desktop-firefox_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-020-iphone-14">
+    <h2 style="margin:0 0 6px">REG-020 Logged-in user opening /register is redirected</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPhone 14 (Safari)</code> &nbsp;•&nbsp; 5.6s</div>
+    <ul><li><b>Jira:</b> KAN-201</li><li><b>Browser:</b> WebKit (Safari) · 390×664 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-020_iphone-14_01_register-while-logged-in.png" target="_blank"><img loading="lazy" src="media/REG-020_iphone-14_01_register-while-logged-in.png" alt="REG-020_iphone-14_01_register-while-logged-in"></a><figcaption>REG-020_iphone-14_01_register-while-logged-in (click to enlarge)</figcaption></figure><figure><a href="media/REG-020_iphone-14_02_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-020_iphone-14_02_final-screen.png" alt="REG-020_iphone-14_02_final-screen"></a><figcaption>REG-020_iphone-14_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-020_iphone-14_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-021-galaxy-s24">
+    <h2 style="margin:0 0 6px">REG-021 Country dropdown shows exactly the 10 supported countries</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Galaxy S24 (Samsung Internet)</code> &nbsp;•&nbsp; 4.8s</div>
+    <ul><li><b>Jira:</b> KAN-202</li><li><b>Browser:</b> Chromium (Samsung Internet identity) · 360×780 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-021_galaxy-s24_01_chosen-country-on-the-sender-card.png" target="_blank"><img loading="lazy" src="media/REG-021_galaxy-s24_01_chosen-country-on-the-sender-card.png" alt="REG-021_galaxy-s24_01_chosen-country-on-the-sender-card"></a><figcaption>REG-021_galaxy-s24_01_chosen-country-on-the-sender-card (click to enlarge)</figcaption></figure><figure><a href="media/REG-021_galaxy-s24_02_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-021_galaxy-s24_02_final-screen.png" alt="REG-021_galaxy-s24_02_final-screen"></a><figcaption>REG-021_galaxy-s24_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-021_galaxy-s24_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-022-desktop-firefox">
+    <h2 style="margin:0 0 6px">REG-022 Password fields are masked (Sign Up and Log In)</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Firefox</code> &nbsp;•&nbsp; 2.9s</div>
+    <ul><li><b>Jira:</b> KAN-203</li><li><b>Browser:</b> Gecko (Firefox) · 1280×720</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-022_desktop-firefox_01_masked-password-on-log-in.png" target="_blank"><img loading="lazy" src="media/REG-022_desktop-firefox_01_masked-password-on-log-in.png" alt="REG-022_desktop-firefox_01_masked-password-on-log-in"></a><figcaption>REG-022_desktop-firefox_01_masked-password-on-log-in (click to enlarge)</figcaption></figure><figure><a href="media/REG-022_desktop-firefox_02_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-022_desktop-firefox_02_final-screen.png" alt="REG-022_desktop-firefox_02_final-screen"></a><figcaption>REG-022_desktop-firefox_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-022_desktop-firefox_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="reg-023-ipad">
+    <h2 style="margin:0 0 6px">REG-023 Leading/trailing spaces in email on Sign Up</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPad gen 7 (Safari)</code> &nbsp;•&nbsp; 10.3s</div>
+    <ul><li><b>Jira:</b> KAN-204</li><li><b>Browser:</b> WebKit (Safari) · 810×1080 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/REG-023_ipad_01_email-with-spaces-created.png" target="_blank"><img loading="lazy" src="media/REG-023_ipad_01_email-with-spaces-created.png" alt="REG-023_ipad_01_email-with-spaces-created"></a><figcaption>REG-023_ipad_01_email-with-spaces-created (click to enlarge)</figcaption></figure><figure><a href="media/REG-023_ipad_02_seed-email-with-spaces-alert-email-is-already-registered.png" target="_blank"><img loading="lazy" src="media/REG-023_ipad_02_seed-email-with-spaces-alert-email-is-already-registered.png" alt="REG-023_ipad_02_seed-email-with-spaces-alert-email-is-already-registered"></a><figcaption>REG-023_ipad_02_seed-email-with-spaces-alert-email-is-already-registered (click to enlarge)</figcaption></figure><figure><a href="media/REG-023_ipad_03_final-screen.png" target="_blank"><img loading="lazy" src="media/REG-023_ipad_03_final-screen.png" alt="REG-023_ipad_03_final-screen"></a><figcaption>REG-023_ipad_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/REG-023_ipad_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-001-iphone-14">
+    <h2 style="margin:0 0 6px">LOG-001 Log in with valid credentials</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPhone 14 (Safari)</code> &nbsp;•&nbsp; 5.5s</div>
+    <ul><li><b>Jira:</b> KAN-205</li><li><b>Browser:</b> WebKit (Safari) · 390×664 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-001_iphone-14_01_logged-in-as-ksa.png" target="_blank"><img loading="lazy" src="media/LOG-001_iphone-14_01_logged-in-as-ksa.png" alt="LOG-001_iphone-14_01_logged-in-as-ksa"></a><figcaption>LOG-001_iphone-14_01_logged-in-as-ksa (click to enlarge)</figcaption></figure><figure><a href="media/LOG-001_iphone-14_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-001_iphone-14_02_final-screen.png" alt="LOG-001_iphone-14_02_final-screen"></a><figcaption>LOG-001_iphone-14_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-001_iphone-14_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-002-pixel-7">
+    <h2 style="margin:0 0 6px">LOG-002 Login email is case-insensitive</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Pixel 7 (Chrome)</code> &nbsp;•&nbsp; 5.1s</div>
+    <ul><li><b>Jira:</b> KAN-206</li><li><b>Browser:</b> Chromium (Chrome for Android) · 412×839 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-002_pixel-7_01_login-ksa-qacart-com.png" target="_blank"><img loading="lazy" src="media/LOG-002_pixel-7_01_login-ksa-qacart-com.png" alt="LOG-002_pixel-7_01_login-ksa-qacart-com"></a><figcaption>LOG-002_pixel-7_01_login-ksa-qacart-com (click to enlarge)</figcaption></figure><figure><a href="media/LOG-002_pixel-7_02_login-ksa-qacart-com.png" target="_blank"><img loading="lazy" src="media/LOG-002_pixel-7_02_login-ksa-qacart-com.png" alt="LOG-002_pixel-7_02_login-ksa-qacart-com"></a><figcaption>LOG-002_pixel-7_02_login-ksa-qacart-com (click to enlarge)</figcaption></figure><figure><a href="media/LOG-002_pixel-7_03_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-002_pixel-7_03_final-screen.png" alt="LOG-002_pixel-7_03_final-screen"></a><figcaption>LOG-002_pixel-7_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-002_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-003-desktop-chrome">
+    <h2 style="margin:0 0 6px">LOG-003 Log in with a wrong password</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Chrome</code> &nbsp;•&nbsp; 4.8s</div>
+    <ul><li><b>Jira:</b> KAN-207</li><li><b>Browser:</b> Chromium (Chrome) · 1280×720</li><li><b>Known bug:</b> KAN-35 (wording)</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-003_desktop-chrome_01_wrong-password-wrongpass1.png" target="_blank"><img loading="lazy" src="media/LOG-003_desktop-chrome_01_wrong-password-wrongpass1.png" alt="LOG-003_desktop-chrome_01_wrong-password-wrongpass1"></a><figcaption>LOG-003_desktop-chrome_01_wrong-password-wrongpass1 (click to enlarge)</figcaption></figure><figure><a href="media/LOG-003_desktop-chrome_02_wrong-password-correct-password-other-letter-case.png" target="_blank"><img loading="lazy" src="media/LOG-003_desktop-chrome_02_wrong-password-correct-password-other-letter-case.png" alt="LOG-003_desktop-chrome_02_wrong-password-correct-password-other-letter-case"></a><figcaption>LOG-003_desktop-chrome_02_wrong-password-correct-password-other-letter-case (click to enlarge)</figcaption></figure><figure><a href="media/LOG-003_desktop-chrome_03_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-003_desktop-chrome_03_final-screen.png" alt="LOG-003_desktop-chrome_03_final-screen"></a><figcaption>LOG-003_desktop-chrome_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-003_desktop-chrome_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-004-galaxy-s24">
+    <h2 style="margin:0 0 6px">LOG-004 Log in with an unknown email shows the same generic error</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Galaxy S24 (Samsung Internet)</code> &nbsp;•&nbsp; 2.2s</div>
+    <ul><li><b>Jira:</b> KAN-208</li><li><b>Browser:</b> Chromium (Samsung Internet identity) · 360×780 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-004_galaxy-s24_01_unknown-email.png" target="_blank"><img loading="lazy" src="media/LOG-004_galaxy-s24_01_unknown-email.png" alt="LOG-004_galaxy-s24_01_unknown-email"></a><figcaption>LOG-004_galaxy-s24_01_unknown-email (click to enlarge)</figcaption></figure><figure><a href="media/LOG-004_galaxy-s24_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-004_galaxy-s24_02_final-screen.png" alt="LOG-004_galaxy-s24_02_final-screen"></a><figcaption>LOG-004_galaxy-s24_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-004_galaxy-s24_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-005-galaxy-s24">
+    <h2 style="margin:0 0 6px">LOG-005 Empty email and/or password blocks login</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Galaxy S24 (Samsung Internet)</code> &nbsp;•&nbsp; 6.8s</div>
+    <ul><li><b>Jira:</b> KAN-209</li><li><b>Browser:</b> Chromium (Samsung Internet identity) · 360×780 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-005_galaxy-s24_01_empty-both-empty.png" target="_blank"><img loading="lazy" src="media/LOG-005_galaxy-s24_01_empty-both-empty.png" alt="LOG-005_galaxy-s24_01_empty-both-empty"></a><figcaption>LOG-005_galaxy-s24_01_empty-both-empty (click to enlarge)</figcaption></figure><figure><a href="media/LOG-005_galaxy-s24_02_empty-password-empty.png" target="_blank"><img loading="lazy" src="media/LOG-005_galaxy-s24_02_empty-password-empty.png" alt="LOG-005_galaxy-s24_02_empty-password-empty"></a><figcaption>LOG-005_galaxy-s24_02_empty-password-empty (click to enlarge)</figcaption></figure><figure><a href="media/LOG-005_galaxy-s24_03_empty-email-empty.png" target="_blank"><img loading="lazy" src="media/LOG-005_galaxy-s24_03_empty-email-empty.png" alt="LOG-005_galaxy-s24_03_empty-email-empty"></a><figcaption>LOG-005_galaxy-s24_03_empty-email-empty (click to enlarge)</figcaption></figure><figure><a href="media/LOG-005_galaxy-s24_04_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-005_galaxy-s24_04_final-screen.png" alt="LOG-005_galaxy-s24_04_final-screen"></a><figcaption>LOG-005_galaxy-s24_04_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-005_galaxy-s24_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-006-iphone-14">
+    <h2 style="margin:0 0 6px">LOG-006 Newly registered user can log out and log back in</h2>
+    <div><span class="badge failed">failed</span>
+      &nbsp;Device: <code>iOS – iPhone 14 (Safari)</code> &nbsp;•&nbsp; 10.4s</div>
+    <ul><li><b>Jira:</b> KAN-210</li><li><b>Browser:</b> WebKit (Safari) · 390×664 · mobile</li></ul>
+    <pre>Error: expect(page).toHaveURL(expected) failed</pre>
+    <div class="media">
+      <figure><a href="media/LOG-006_iphone-14_01_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-006_iphone-14_01_final-screen.png" alt="LOG-006_iphone-14_01_final-screen"></a><figcaption>LOG-006_iphone-14_01_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-006_iphone-14_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-007-desktop-chrome">
+    <h2 style="margin:0 0 6px">LOG-007 Log In button loading state and &quot;Sign up here&quot; link</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Chrome</code> &nbsp;•&nbsp; 4.6s</div>
+    <ul><li><b>Jira:</b> KAN-211</li><li><b>Browser:</b> Chromium (Chrome) · 1280×720</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-007_desktop-chrome_01_log-in-loading-state.png" target="_blank"><img loading="lazy" src="media/LOG-007_desktop-chrome_01_log-in-loading-state.png" alt="LOG-007_desktop-chrome_01_log-in-loading-state"></a><figcaption>LOG-007_desktop-chrome_01_log-in-loading-state (click to enlarge)</figcaption></figure><figure><a href="media/LOG-007_desktop-chrome_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-007_desktop-chrome_02_final-screen.png" alt="LOG-007_desktop-chrome_02_final-screen"></a><figcaption>LOG-007_desktop-chrome_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-007_desktop-chrome_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-008-pixel-7">
+    <h2 style="margin:0 0 6px">LOG-008 Session persists after reload and in a new tab</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Android – Pixel 7 (Chrome)</code> &nbsp;•&nbsp; 4.3s</div>
+    <ul><li><b>Jira:</b> KAN-212</li><li><b>Browser:</b> Chromium (Chrome for Android) · 412×839 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-008_pixel-7_01_new-tab-still-logged-in.png" target="_blank"><img loading="lazy" src="media/LOG-008_pixel-7_01_new-tab-still-logged-in.png" alt="LOG-008_pixel-7_01_new-tab-still-logged-in"></a><figcaption>LOG-008_pixel-7_01_new-tab-still-logged-in (click to enlarge)</figcaption></figure><figure><a href="media/LOG-008_pixel-7_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-008_pixel-7_02_final-screen.png" alt="LOG-008_pixel-7_02_final-screen"></a><figcaption>LOG-008_pixel-7_02_final-screen (click to enlarge)</figcaption></figure><figure><a href="media/LOG-008_pixel-7_03_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-008_pixel-7_03_final-screen.png" alt="LOG-008_pixel-7_03_final-screen"></a><figcaption>LOG-008_pixel-7_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-008_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-008_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-008_pixel-7_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-009-desktop-chrome">
+    <h2 style="margin:0 0 6px">LOG-009 Log out ends the session</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Chrome</code> &nbsp;•&nbsp; 5.1s</div>
+    <ul><li><b>Jira:</b> KAN-213</li><li><b>Browser:</b> Chromium (Chrome) · 1280×720</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-009_desktop-chrome_01_after-logout.png" target="_blank"><img loading="lazy" src="media/LOG-009_desktop-chrome_01_after-logout.png" alt="LOG-009_desktop-chrome_01_after-logout"></a><figcaption>LOG-009_desktop-chrome_01_after-logout (click to enlarge)</figcaption></figure><figure><a href="media/LOG-009_desktop-chrome_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-009_desktop-chrome_02_final-screen.png" alt="LOG-009_desktop-chrome_02_final-screen"></a><figcaption>LOG-009_desktop-chrome_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-009_desktop-chrome_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-010-desktop-chrome">
+    <h2 style="margin:0 0 6px">LOG-010 Protected pages redirect to Log In when logged out</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Chrome</code> &nbsp;•&nbsp; 4.9s</div>
+    <ul><li><b>Jira:</b> KAN-214</li><li><b>Browser:</b> Chromium (Chrome) · 1280×720</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-010_desktop-chrome_01_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-010_desktop-chrome_01_final-screen.png" alt="LOG-010_desktop-chrome_01_final-screen"></a><figcaption>LOG-010_desktop-chrome_01_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-010_desktop-chrome_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-011-desktop-firefox">
+    <h2 style="margin:0 0 6px">LOG-011 Logged-in user opening /login is redirected</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>Desktop Firefox</code> &nbsp;•&nbsp; 4.3s</div>
+    <ul><li><b>Jira:</b> KAN-215</li><li><b>Browser:</b> Gecko (Firefox) · 1280×720</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-011_desktop-firefox_01_login-while-logged-in.png" target="_blank"><img loading="lazy" src="media/LOG-011_desktop-firefox_01_login-while-logged-in.png" alt="LOG-011_desktop-firefox_01_login-while-logged-in"></a><figcaption>LOG-011_desktop-firefox_01_login-while-logged-in (click to enlarge)</figcaption></figure><figure><a href="media/LOG-011_desktop-firefox_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-011_desktop-firefox_02_final-screen.png" alt="LOG-011_desktop-firefox_02_final-screen"></a><figcaption>LOG-011_desktop-firefox_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-011_desktop-firefox_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-012-desktop-chrome">
+    <h2 style="margin:0 0 6px">LOG-012 Return to the originally requested page after login (US-005)</h2>
+    <div><span class="badge failed">failed</span>
+      &nbsp;Device: <code>Desktop Chrome</code> &nbsp;•&nbsp; 6.8s</div>
+    <ul><li><b>Jira:</b> KAN-216</li><li><b>Browser:</b> Chromium (Chrome) · 1280×720</li><li><b>Known bug:</b> KAN-33</li></ul>
+    <pre>Error: user should return to /shipments</pre>
+    <div class="media">
+      <figure><a href="media/LOG-012_desktop-chrome_01_landing-page-after-login-from-a-deep-link.png" target="_blank"><img loading="lazy" src="media/LOG-012_desktop-chrome_01_landing-page-after-login-from-a-deep-link.png" alt="LOG-012_desktop-chrome_01_landing-page-after-login-from-a-deep-link"></a><figcaption>LOG-012_desktop-chrome_01_landing-page-after-login-from-a-deep-link (click to enlarge)</figcaption></figure><figure><a href="media/LOG-012_desktop-chrome_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-012_desktop-chrome_02_final-screen.png" alt="LOG-012_desktop-chrome_02_final-screen"></a><figcaption>LOG-012_desktop-chrome_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-012_desktop-chrome_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-013-ipad">
+    <h2 style="margin:0 0 6px">LOG-013 Switching users shows only the new user&#39;s data</h2>
+    <div><span class="badge failed">failed</span>
+      &nbsp;Device: <code>iOS – iPad gen 7 (Safari)</code> &nbsp;•&nbsp; 11.6s</div>
+    <ul><li><b>Jira:</b> KAN-217</li><li><b>Browser:</b> WebKit (Safari) · 810×1080 · mobile</li></ul>
+    <pre>Error: expect(page).toHaveURL(expected) failed</pre>
+    <div class="media">
+      <figure><a href="media/LOG-013_ipad_01_ksa-shipments-noted-tr342788851.png" target="_blank"><img loading="lazy" src="media/LOG-013_ipad_01_ksa-shipments-noted-tr342788851.png" alt="LOG-013_ipad_01_ksa-shipments-noted-tr342788851"></a><figcaption>LOG-013_ipad_01_ksa-shipments-noted-tr342788851 (click to enlarge)</figcaption></figure><figure><a href="media/LOG-013_ipad_02_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-013_ipad_02_final-screen.png" alt="LOG-013_ipad_02_final-screen"></a><figcaption>LOG-013_ipad_02_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-013_ipad_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+  <section class="card" id="log-014-ipad">
+    <h2 style="margin:0 0 6px">LOG-014 Leading/trailing spaces in email on Log In</h2>
+    <div><span class="badge passed">passed</span>
+      &nbsp;Device: <code>iOS – iPad gen 7 (Safari)</code> &nbsp;•&nbsp; 5.1s</div>
+    <ul><li><b>Jira:</b> KAN-218</li><li><b>Browser:</b> WebKit (Safari) · 810×1080 · mobile</li></ul>
+    
+    <div class="media">
+      <figure><a href="media/LOG-014_ipad_01_login-with-leading-spaces-created.png" target="_blank"><img loading="lazy" src="media/LOG-014_ipad_01_login-with-leading-spaces-created.png" alt="LOG-014_ipad_01_login-with-leading-spaces-created"></a><figcaption>LOG-014_ipad_01_login-with-leading-spaces-created (click to enlarge)</figcaption></figure><figure><a href="media/LOG-014_ipad_02_login-with-trailing-spaces-created.png" target="_blank"><img loading="lazy" src="media/LOG-014_ipad_02_login-with-trailing-spaces-created.png" alt="LOG-014_ipad_02_login-with-trailing-spaces-created"></a><figcaption>LOG-014_ipad_02_login-with-trailing-spaces-created (click to enlarge)</figcaption></figure><figure><a href="media/LOG-014_ipad_03_final-screen.png" target="_blank"><img loading="lazy" src="media/LOG-014_ipad_03_final-screen.png" alt="LOG-014_ipad_03_final-screen"></a><figcaption>LOG-014_ipad_03_final-screen (click to enlarge)</figcaption></figure><figure><video controls preload="metadata" src="media/LOG-014_ipad_video.webm"></video><figcaption>Video</figcaption></figure>
+    </div>
+  </section>
+</body></html>

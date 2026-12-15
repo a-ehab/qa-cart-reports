@@ -1,0 +1,11 @@
+{
+  "runId": "49426399878",
+  "startedAt": "2026-12-15T00:10:58.556Z",
+  "passed": 31,
+  "failed": 6,
+  "total": 37,
+  "trigger": "test-executor functional-auth",
+  "seed": 753900,
+  "runType": "github",
+  "spec": "functional-auth"
+}
