@@ -1,0 +1,8 @@
+{
+  "runId": "49425331847",
+  "startedAt": "2026-12-15T00:04:03.528Z",
+  "passed": 33,
+  "failed": 4,
+  "total": 37,
+  "trigger": "functional login & registration"
+}
