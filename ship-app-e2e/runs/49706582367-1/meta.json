@@ -1,0 +1,17 @@
+{
+  "runId": "49706582367-1",
+  "startedAt": "2026-12-16T03:03:05.908Z",
+  "verdict": "passed",
+  "total": 8,
+  "passed": 8,
+  "durationMs": 11894.777,
+  "event": "pull_request",
+  "pr": {
+    "number": "1",
+    "title": "Add Playwright E2E suite with CI and Slack reporting",
+    "url": "https://github.com/a-ehab/ship-app/pull/1"
+  },
+  "ref": "e2e-playwright",
+  "sha": "74d65cc28c252d727edb4f44011f63eb28d84e11",
+  "runUrl": "https://github.com/a-ehab/ship-app/actions/runs/49706582367"
+}
